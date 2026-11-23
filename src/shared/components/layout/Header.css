@@ -1,0 +1,10 @@
+@reference "../../styles/index.css";
+
+.header .nav-link {
+  @apply transition-colors duration-300 hover:text-primary;
+}
+
+.header .profile-icon {
+  @apply w-10 h-10 bg-secondary rounded-full flex justify-center items-center font-bold text-[#1A9485] text-xl
+  cursor-pointer;
+}

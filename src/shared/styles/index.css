@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "components.css";
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/Inter-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/Inter-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-primary: #175c4b;
+  --color-secondary: #e8f1e9;
+  --font-inter: "Inter", sans-serif;
+}
+
+.container {
+  @apply w-full max-w-300 my-0 mx-auto py-0 px-5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Edge Scrollbar */
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #e8f1e9;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #175c4b;
+  border-radius: 10px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #104536;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
