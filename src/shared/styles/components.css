@@ -4,4 +4,10 @@
            hover:bg-green-800! transition-colors duration-300
            cursor-pointer;
   }
+  .btn-secondary {
+    @apply text-primary px-5 py-2 rounded-md
+           hover:bg-[#E3E9E2] transition-colors duration-300
+           bg-transparent border border-[#E3E9E2]
+           cursor-pointer;
+  }
 }

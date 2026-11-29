@@ -19,7 +19,7 @@ function Gallery({ name }) {
       <img
         src={isActive}
         alt="Product Gallery"
-        className="product-gallery mt-7 w-160 h-160 object-contain bg-transparent cursor-pointer"
+        className="product-gallery mt-7 w-170 h-170 object-cover rounded-4xl bg-transparent cursor-pointer"
       />
       <div className="gallery-thumbnails mt-6 flex gap-5">
         <img
