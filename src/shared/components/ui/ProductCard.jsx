@@ -1,9 +1,25 @@
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faStar } from "@fortawesome/free-solid-svg-icons";
+import { useNavigate } from "react-router";
+import Review from "./Review";
 
 function ProductCard({ imgUrl, category, productName, price, review }) {
+  const navigate = useNavigate();
+
+  function handleProductClick(product) {
+    const slug = product.title.replaceAll(" ", "-");
+
+    navigate(`/shop/${product.id}/${slug}`);
+  }
+
   return (
-    <div className="border border-solid border-[#E3E9E2] p-2.5 rounded-xl">
+    <div
+      onClick={() =>
+        handleProductClick({
+          id: 15,
+          title: "Everyday Ceramic Set",
+        })
+      }
+      className="border border-solid border-[#E3E9E2] p-2.5 rounded-xl hover:scale-110 transition duration-300"
+    >
       <img src={imgUrl} alt={productName} className="h-52.5" />
 
       <p className="category text-[10px] text-[#607268] uppercase tracking-widest pt-4.5">
@@ -17,16 +33,7 @@ function ProductCard({ imgUrl, category, productName, price, review }) {
       <div className="price-review flex justify-between items-center mt-4.5">
         <h3 className="price  font-bold text-primary text-[18px]">{price}</h3>
 
-        <div className="review flex gap-2 text-[11px] text-[#886322]">
-          <div className="stars">
-            <FontAwesomeIcon icon={faStar} />
-            <FontAwesomeIcon icon={faStar} />
-            <FontAwesomeIcon icon={faStar} />
-            <FontAwesomeIcon icon={faStar} />
-            <FontAwesomeIcon icon={faStar} />
-          </div>
-          {review}
-        </div>
+        <Review review={review} />
       </div>
     </div>
   );
