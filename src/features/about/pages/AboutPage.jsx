@@ -53,9 +53,9 @@ export default About;
 
 function ValueCard({ icon, title, description }) {
   return (
-    <div className="value-card border border-[#E3E9E2] rounded-[20px] bg-white p-7 ">
+    <div className="value-card border border-[#E3E9E2] rounded-[20px] bg-white p-7 hover:scale-110 transition-transform duration-300">
       <div className="h-13 w-13 rounded-[14px] bg-[#E4F0E8] flex justify-center items-center">
-        <img src={icon} alt={title} className=" text-2xl  " />
+        <img src={icon} alt={title} className=" text-2xl" />
       </div>
       <h4 className="heading text-[22px] font-semibold mt-7 text-primary">
         {title}
