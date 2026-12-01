@@ -4,7 +4,7 @@ import { Link } from "react-router";
 function Footer() {
   return (
     <footer className="footer mt-17 bg-primary text-white px-18 py-12">
-      <div className="container flex gap-26.5 flex-wrap">
+      <div className="container flex gap-26.5 flex-wrap bg-primary!">
         <div className="brand flex-1">
           <Brand BrandTaglineColor={"text-white"} />
 

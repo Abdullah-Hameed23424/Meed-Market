@@ -6,8 +6,8 @@ import Brand from "../ui/Brand";
 
 function Header() {
   return (
-    <header className="header">
-      <div className="container flex justify-between items-center h-22">
+    <header className="header mb-9.5 shadow-md">
+      <div className="container bg-white! flex justify-between items-center h-22">
         <Brand />
 
         <nav className="flex-2 flex gap-10 p-5 text-black">

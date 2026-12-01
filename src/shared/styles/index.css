@@ -25,7 +25,7 @@
 }
 
 @theme {
-  --color-primary: #175c4b;
+  --color-primary: #173f35;
   --color-secondary: #e8f1e9;
   --font-inter: "Inter", sans-serif;
   --font-inter-thin: "Inter-thin", sans-serif;
@@ -35,6 +35,10 @@
   @apply w-full max-w-300 my-0 mx-auto py-0 px-5;
 }
 
+*::selection {
+  background: var(--color-primary);
+  color: var(--color-secondary);
+}
 html {
   scroll-behavior: smooth;
 }
@@ -59,4 +63,5 @@ html::-webkit-scrollbar-thumb:hover {
 
 body {
   font-family: "Inter", sans-serif;
+  background-color: #fafbf8;
 }
