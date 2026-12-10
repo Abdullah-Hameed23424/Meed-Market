@@ -4,6 +4,7 @@ import { faCartShopping } from "@fortawesome/free-solid-svg-icons";
 import "./Header.css";
 import Brand from "../ui/Brand";
 
+
 function Header() {
   return (
     <header className="header mb-9.5 shadow-md">
@@ -32,13 +33,13 @@ function Header() {
             placeholder="Search products..."
           />
 
-          <button
+          <Link
+            to="/cart"
             className="btn-primary bg-[#12213B] flex items-center gap-2"
-            type="button"
           >
             <FontAwesomeIcon icon={faCartShopping} />
             Cart
-          </button>
+          </Link>
 
           <div className="profile-icon">A</div>
         </div>

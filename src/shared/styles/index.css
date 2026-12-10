@@ -27,6 +27,7 @@
 @theme {
   --color-primary: #173f35;
   --color-secondary: #e8f1e9;
+  --color-tertiary: #607268;
   --font-inter: "Inter", sans-serif;
   --font-inter-thin: "Inter-thin", sans-serif;
 }

@@ -3,8 +3,8 @@ import { Routes, Route } from "react-router";
 import HomePage from "../../features/home/pages/HomePage";
 import ShopPage from "../../features/catalog/pages/ShopPage";
 import AboutPage from "../../features/about/pages/AboutPage";
-import ContactPage from "../../features/contact/pages/ContactPage";
 import ProductDetails from "../../features/catalog/pages/ProductDetails";
+import Cart from "../../features/cart/pages/CartPage";
 
 function AppRouter() {
   return (
@@ -17,7 +17,7 @@ function AppRouter() {
 
       <Route path="/about" element={<AboutPage />} />
 
-      <Route path="/contact" element={<ContactPage />} />
+      <Route path="/cart" element={<Cart />} />
     </Routes>
   );
 }
